@@ -1,5 +1,11 @@
 # iconsprout
 
+## 0.2.1
+
+### Patch Changes
+
+- 266d449: Rebuild with updated build tooling (tsup 9, TypeScript 6). No API changes.
+
 ## 0.2.0
 
 ### Minor Changes
